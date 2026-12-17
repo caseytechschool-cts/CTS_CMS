@@ -11,7 +11,7 @@ cryptography==40.0.2
 Deprecated==1.2.13
 docx2pdf==0.1.8
 docxcompose==1.4.0
-docxtpl==0.16.6
+docform>=1.1.0
 Eel==0.16.0
 future==0.18.3
 gcloud==0.18.3

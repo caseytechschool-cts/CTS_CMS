@@ -1,4 +1,4 @@
-from docxtpl import DocxTemplate, InlineImage
+from docform import DocxTemplate, InlineImage
 from docx.shared import Mm
 import glob
 from os import path, makedirs
